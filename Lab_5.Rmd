@@ -1,0 +1,22 @@
+```{r linear_regression, message=FALSE, warning=FALSE}
+# Load dataset
+data("iris")
+
+#Fit a linear regression model
+lm_model <- lm(Sepal.Length ~ Petal.Length, data = iris)
+
+# Model summary
+summary(lm_model)
+
+
+# Plot data with regression line
+plot(iris$Petal.Length, iris$Sepal.Length,
+     pch = 19, col = "blue",
+     xlab = "Petal.Length", ylab ="Sepal.Length",
+     main = "Linear Regression: Sepal.Length between Petal.length")
+abline(lm_model, col="red", lwd = 2)
+```
+
+
+
+
